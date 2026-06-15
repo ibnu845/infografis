@@ -1,0 +1,118 @@
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background: #ddd;
+}
+
+.container {
+    width: 800px;
+    margin: auto;
+    background: #eee;
+    padding: 30px;
+}
+
+/* JUDUL */
+.title {
+    text-align: center;
+    letter-spacing: 4px;
+}
+
+/* LABEL TIMELINE */
+.timeline-label {
+    text-align: center;
+    margin: 20px 0;
+    background: #333;
+    color: #fff;
+    display: inline-block;
+    padding: 6px 20px;
+    letter-spacing: 3px;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* GARIS TENGAH */
+.timeline {
+    position: relative;
+    margin-top: 20px;
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    width: 2px;
+    height: 100%;
+    background: #999;
+    transform: translateX(-50%);
+}
+
+/* ITEM */
+.timeline-item {
+    width: 50%;
+    position: relative;
+    margin-bottom: 50px;
+}
+
+/* GAMBAR BULAT */
+.timeline-item img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+}
+
+/* TEKS */
+.text {
+    font-size: 13px;
+}
+
+.text h3 {
+    letter-spacing: 2px;
+    font-size: 12px;
+}
+
+/* POSISI KIRI */
+.left {
+    text-align: right;
+    padding-right: 40px;
+}
+
+.left img {
+    float: right;
+}
+
+/* POSISI KANAN */
+.right {
+    margin-left: 50%;
+    padding-left: 40px;
+}
+
+.right img {
+    float: left;
+}
+
+/* TITIK DI TENGAH */
+.timeline-item::after {
+    content: "";
+    position: absolute;
+    top: 60px;
+    width: 10px;
+    height: 10px;
+    background: #000000;
+    border-radius: 50%;
+}
+
+.left::after {
+    right: -5px;
+}
+
+.right::after {
+    left: -5px;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    margin-top: 30px;
+    letter-spacing: 2px;
+}
